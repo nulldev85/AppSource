@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1361",
+          "date": "2026-12-02T05:33:21Z",
+          "localizedDescription": "• The Library got a glow-up. The banner shows each title's poster art with no text on it, fading into a color pulled from the art, and that color follows you through the whole Library tab. Basically a mood ring, but for movies.\n• Continue Watching and Up Next got a makeover: the progress bar and “S05E15 · 10m left” share one line on the picture, with the show and episode names underneath. Up Next names the episode, so you're not guessing.\n• If your server has landscape art, those cards use it, Up Next included. No more settling for whatever backdrop showed up first.\n• Posters and logos load once and stay put, instead of swapping themselves out every time you scroll.\n• More Like This is in the player: info, next episodes, cast and similar titles in one tap. Pick something and you land on its page.\n• New: default audio and subtitle languages, in Settings › Playback. A show still remembers what you picked for it, because consistency matters.\n• New: Landscape Posters, in Settings › Artwork & Metadata, for anyone who thinks wide cards look better than tall ones. They do, a little.\n• Settings fits on one screen now, in six tidy pages. Skip Intro finally lives under Playback, where you'd actually look for it.\n• Sports cards are darker, the colored strip along the bottom is gone, and team crests and league logos are bigger. Same cards, easier to read.\n• The player shows the title's logo above the seek bar instead of plain text.\n• AetherEngine got an update: faster starts, no more waiting on MKVs packed with subtitle fonts, and sharper interlaced TV.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-46811670314/Lineup-iPhone-0.21.0-1361.ipa",
+          "size": 43153483,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1290",
           "date": "2026-11-28T12:18:12Z",
           "localizedDescription": "• Sports Tab Overhaul: Replaced the lazy list with a horizontal league switcher, a featured matchup card, and head-to-head game cards with colliding team colors and ghosted logos.\n• Silo Audiobooks: Native audiobook support with its own player (chapters, speed, sleep timer, Continue Listening, and a mini-player that actually stays out of the way).\n• New Apple TV Remote: Burned the old generic one to the ground. Now has live artwork, a scrubbable progress bar, a glass touchpad, real buttons, and a Send to TV button right inside the iPhone player.\n• Player Options: Tucked the options menu cleanly right under the Dynamic Island so changing subtitles stops blocking half the screen.\n• Duplicate Channels: Show Duplicate Channels actually works now instead of gaslighting everyone who uses an IPTV editor.\n• Small Fixes: Fixed the Liquid Glass nav bar morphing weird, gave Lineup its proper red-and-black look, and added actual blue to Silo's buttons.",
@@ -338,15 +347,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-42769070115/Lineup-iPhone-0.19.0-1083.ipa",
           "size": 83619049,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "1073",
-          "date": "2026-11-07T09:28:07Z",
-          "localizedDescription": "• Shows you're caught up on stay in Continue Watching, with the next episode's air date, or a Coming Soon card until one is scheduled.\n• With two servers connected, like Nullfin and AIOStreams, a movie or show shows up once in Continue Watching, and your progress reaches both servers whichever one played it.\n• Continue Watching keeps up with your other devices: something you finish on the Apple TV moves on here too, and Lineup checks again whenever you come back to the app.\n• Nullfin and other Jellyfin servers' streams now show exactly the way your formatter writes them, like AIOStreams' do.\n• Games that won't load move to another channel within about 15 seconds instead of minutes, and Lineup remembers channels that failed and tries the working ones first next time.\n• Ambient Mode spreads the picture's colours into the black bars around it, like YouTube. Turn it off in Metadata settings.\n• Show names in the TV Guide no longer carry the tiny raised \"New\" some providers add; new episodes get a clean NEW badge instead.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-42358253370/Lineup-iPhone-0.19.0-1073.ipa",
-          "size": 84845685,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -360,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1099",
+          "date": "2026-12-02T04:59:43Z",
+          "localizedDescription": "• The Library is one row at a time now. Whatever you're on fills the screen with its artwork, right up behind the tabs. Very fancy couch energy.\n• Continue Watching and Up Next got a makeover: the progress bar and “S05E15 · 10m left” share one line on the picture, with the show and episode names underneath. Up Next names the episode, so you're not guessing.\n• If your server has landscape art, those cards use it, Up Next included. No more settling for whatever backdrop showed up first.\n• New: default audio and subtitle languages, in Settings › Metadata. A show still remembers what you picked for it, because consistency matters.\n• New: Landscape Posters, in Settings › Metadata, for anyone who thinks wide cards look better than tall ones. They do, a little.\n• The sport filters, Cancel and Pregame buttons light up like the tab bar instead of a blinding white block.\n• Sports cards are darker, the colored strip along the bottom is gone, and team crests and league logos are bigger. Same cards, easier to read.\n• The player shows the title's logo above the seek bar instead of plain text.\n• AetherEngine got an update: faster starts, no more waiting on MKVs packed with subtitle fonts, and sharper interlaced TV.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-46811670247-1/Lineup-tvOS-0.21.0-1099.ipa",
+          "size": 53529279,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1032",
@@ -493,15 +502,6 @@
           "localizedDescription": "• Immersive lighting stays inside the black bars during playback. The light bands are half as deep.\n• Scrolling through Library posters does less work, and moving focus stops animated artwork from decoding after you leave a card.\n• Coming back from the screensaver is smoother, especially with a large watch history or a connected Jellyfin server.\n• Stream results show the release’s file size when the server provides it, including when you use your server’s formatter.",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-42967089748-1/Lineup-tvOS-0.19.0-835.ipa",
           "size": 50082774,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "829",
-          "date": "2026-11-07T09:25:47Z",
-          "localizedDescription": "• Shows you're caught up on stay in Continue Watching, with the next episode's air date, or a Coming Soon card until one is scheduled.\n• With two servers connected, like Nullfin and AIOStreams, a movie or show shows up once in Continue Watching, and your progress reaches both servers whichever one played it.\n• Continue Watching keeps up with your iPhone: something you finish there moves on here too.\n• Nullfin and other Jellyfin servers' streams now show exactly the way your formatter writes them, like AIOStreams' do.\n• Games that won't load move to another channel within about 15 seconds instead of minutes, and Lineup remembers channels that failed and tries the working ones first next time.\n• Ambient Mode spreads the picture's colours into any black bars around it. Turn it off in Metadata settings.\n• Search lists its genres from A to Z, and show names in the guide no longer carry the tiny raised \"New\" some providers add.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-42358253312-1/Lineup-tvOS-0.19.0-829.ipa",
-          "size": 49830870,
           "minOSVersion": "18.0"
         }
       ]
