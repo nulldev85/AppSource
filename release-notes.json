@@ -9,16 +9,15 @@
         "e8bc1c33a70c5bcde399a3dbdac28ce5d30451d4"
       ],
       "notes": [
-        "The Library got a glow-up. On iPhone, the banner shows each title's poster art with no text on it and fades into a color pulled from the art, and that color follows you through the whole Library tab. On Apple TV, it's one row at a time, with whatever you're on filling the screen right up behind the tabs. Very fancy couch energy.",
-        "Continue Watching and Up Next got a makeover: the progress bar and “S05E15 · 10m left” share one line on the picture, with the show and episode names underneath. If your server has landscape art, those cards use it, Up Next included.",
-        "Posters and logos load once and stay put, instead of swapping themselves out every time you scroll.",
-        "New on iPhone: More Like This in the player. Info, next episodes, cast and similar titles in one tap, and picking something takes you to its page.",
-        "New: default audio and subtitle languages, under Settings › Playback on iPhone and Settings › Metadata on Apple TV. A show still remembers what you picked for it, because consistency matters.",
-        "New: Landscape Posters, for anyone who thinks wide cards look better than tall ones. They do, a little. It's under Artwork & Metadata on iPhone and Metadata on Apple TV.",
-        "Settings on iPhone fits on one screen now, in six tidy pages. Skip Intro finally lives under Playback, where you'd actually look for it.",
-        "Sports cards are darker, the colored strip along the bottom is gone, and team crests and league logos are bigger. On Apple TV, the sport filters, Cancel and Pregame buttons light up like the tab bar instead of a blinding white block.",
-        "The player shows the title's logo above the seek bar instead of plain text.",
-        "AetherEngine got an update: faster starts, no more waiting on MKVs packed with subtitle fonts, and sharper interlaced TV."
+        "The Library got a glow-up: on iPhone it takes on the colors of whatever you're looking at, and on Apple TV it's full-screen artwork, one row at a time. Your movies finally have a vibe.",
+        "Continue Watching and Up Next got cleaned up: time left on one line, names underneath, and your server's landscape art if it has any.",
+        "Posters stopped changing their minds every time you scroll.",
+        "The player shows the title's logo now, and on iPhone there's More Like This, for when you're 20 minutes in and already regretting your choice.",
+        "Pick your default audio and subtitle languages in Settings. Shows still remember what you chose for them, so no relitigating every episode.",
+        "Landscape Posters is a thing now, for the wide-card people. You know who you are.",
+        "iPhone Settings fits on one screen. Skip Intro lives under Playback now, where it should've been all along.",
+        "Sports cards are darker with bigger logos, and the Apple TV buttons quit flashbanging you in white.",
+        "AetherEngine update: faster starts, and MKVs hoarding subtitle fonts don't make you wait anymore."
       ]
     },
     {
@@ -29,16 +28,15 @@
         "e8bc1c33a70c5bcde399a3dbdac28ce5d30451d4"
       ],
       "notes": [
-        "The Library got a glow-up. On iPhone, the banner shows each title's poster art with no text on it and fades into a color pulled from the art, and that color follows you through the whole Library tab. On Apple TV, it's one row at a time, with whatever you're on filling the screen right up behind the tabs. Very fancy couch energy.",
-        "Continue Watching and Up Next got a makeover: the progress bar and “S05E15 · 10m left” share one line on the picture, with the show and episode names underneath. If your server has landscape art, those cards use it, Up Next included.",
-        "Posters and logos load once and stay put, instead of swapping themselves out every time you scroll.",
-        "New on iPhone: More Like This in the player. Info, next episodes, cast and similar titles in one tap, and picking something takes you to its page.",
-        "New: default audio and subtitle languages, under Settings › Playback on iPhone and Settings › Metadata on Apple TV. A show still remembers what you picked for it, because consistency matters.",
-        "New: Landscape Posters, for anyone who thinks wide cards look better than tall ones. They do, a little. It's under Artwork & Metadata on iPhone and Metadata on Apple TV.",
-        "Settings on iPhone fits on one screen now, in six tidy pages. Skip Intro finally lives under Playback, where you'd actually look for it.",
-        "Sports cards are darker, the colored strip along the bottom is gone, and team crests and league logos are bigger. On Apple TV, the sport filters, Cancel and Pregame buttons light up like the tab bar instead of a blinding white block.",
-        "The player shows the title's logo above the seek bar instead of plain text.",
-        "AetherEngine got an update: faster starts, no more waiting on MKVs packed with subtitle fonts, and sharper interlaced TV."
+        "The Library got a glow-up: on iPhone it takes on the colors of whatever you're looking at, and on Apple TV it's full-screen artwork, one row at a time. Your movies finally have a vibe.",
+        "Continue Watching and Up Next got cleaned up: time left on one line, names underneath, and your server's landscape art if it has any.",
+        "Posters stopped changing their minds every time you scroll.",
+        "The player shows the title's logo now, and on iPhone there's More Like This, for when you're 20 minutes in and already regretting your choice.",
+        "Pick your default audio and subtitle languages in Settings. Shows still remember what you chose for them, so no relitigating every episode.",
+        "Landscape Posters is a thing now, for the wide-card people. You know who you are.",
+        "iPhone Settings fits on one screen. Skip Intro lives under Playback now, where it should've been all along.",
+        "Sports cards are darker with bigger logos, and the Apple TV buttons quit flashbanging you in white.",
+        "AetherEngine update: faster starts, and MKVs hoarding subtitle fonts don't make you wait anymore."
       ]
     },
     {
