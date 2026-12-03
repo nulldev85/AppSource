@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1372",
+          "date": "2026-12-03T09:34:12Z",
+          "localizedDescription": "• Quick hotfix for the ESPN 403 errors some folks hit right after updating: turns out the app was acting like an over-caffeinated toddler and firing 100+ scoreboard requests a minute (including off-season leagues like MLB in December), which made ESPN put your IP in timeout.\n• Added proper per-league caching (45s only when games are actually live, 10m when idle, 30m for off-season leagues, 60m for tomorrow) plus automatic 403/429 backoff so Lineup plays nice and never trips ESPN's rate limiter again.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-47065139112/Lineup-iPhone-0.21.0-1372.ipa",
+          "size": 43550879,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1370",
           "date": "2026-12-03T05:18:34Z",
           "localizedDescription": "• URGENT — update ASAP: ESPN got salty and blocked my server's IP, freezing live NBA, NHL, NFL, and MLB scores at 0-0 all night. Both iPhone and Apple TV now grab scores straight from ESPN on their own, so one cranky server can never nuke scores for everyone again.\n• iPhone Live TV player got a full Liquid Glass overhaul: channels launch straight into fullscreen with PiP, a floating Multiview mini-player, AirPlay, Brightness & Volume sliders, and a cross-playlist Quality switcher (4K/FHD/HD).\n• Also new in the iPhone player: audio delay & track picker, subtitle settings, aspect ratios (Original, Fill, Stretch, 4:3, 21:9), live engine switching, a sleep timer, and the 3-bar Lineup logo animating while channels load or buffer.\n• Info, Matches (filtered to the sports you actually follow), Favorites, Recent, and Replay now live in Lineup's native tab bar, Live Stats is back for sports games, and the Sports/Search pills (plus a yellow My Teams pill) finally match.",
@@ -338,15 +347,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-43570415444/Lineup-iPhone-0.19.0-1101.ipa",
           "size": 37803370,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "1089",
-          "date": "2026-11-11T06:05:05Z",
-          "localizedDescription": "• The smaller iPhone download includes AetherEngine 7.62.1 and MPVKit. MPVKit can take over when AetherEngine can’t open a stream.\n• The Library hero uses backdrop artwork. Pick multiple catalogs for the hero or shuffle titles across your catalogs.\n• You can hide the built-in genre categories in Search and move stream badges above the server’s formatted text.\n• Switching My Teams or changing leagues now starts the schedule at the top, with live games and upcoming days in separate rows.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-42967089687/Lineup-iPhone-0.19.0-1089.ipa",
-          "size": 37704976,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -360,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1107",
+          "date": "2026-12-03T09:07:06Z",
+          "localizedDescription": "• Quick hotfix for the ESPN 403 errors some folks hit right after updating: turns out the app was acting like an over-caffeinated toddler and firing 100+ scoreboard requests a minute (including off-season leagues like MLB in December), which made ESPN put your IP in timeout.\n• Added proper per-league caching (45s only when games are actually live, 10m when idle, 30m for off-season leagues, 60m for tomorrow) plus automatic 403/429 backoff so Lineup plays nice and never trips ESPN's rate limiter again.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47065139005-2/Lineup-tvOS-0.21.0-1107.ipa",
+          "size": 53543364,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1103",
@@ -502,15 +511,6 @@
           "localizedDescription": "• Seerr requests go season by season, and you'll see why a title or season can't be requested instead of a generic error.\n• Setting up Silo works with the address from its docs page, and playback sessions end properly when you stop watching.\n• If the sports schedule can't refresh because of a secure connection problem, it tells you that.",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-43570415490-1/Lineup-tvOS-0.19.0-839.ipa",
           "size": 50092114,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "835",
-          "date": "2026-11-11T05:58:14Z",
-          "localizedDescription": "• Immersive lighting stays inside the black bars during playback. The light bands are half as deep.\n• Scrolling through Library posters does less work, and moving focus stops animated artwork from decoding after you leave a card.\n• Coming back from the screensaver is smoother, especially with a large watch history or a connected Jellyfin server.\n• Stream results show the release’s file size when the server provides it, including when you use your server’s formatter.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-42967089748-1/Lineup-tvOS-0.19.0-835.ipa",
-          "size": 50082774,
           "minOSVersion": "18.0"
         }
       ]
