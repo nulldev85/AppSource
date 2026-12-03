@@ -9,11 +9,10 @@
         "421cfd50fa099f16f579433bd5763e88300d66c5"
       ],
       "notes": [
-        "URGENT — update ASAP: ESPN got salty and blocked my server's IP, which froze live NBA/NHL/NFL/MLB scores at 0-0 all night. Moved scoreboards straight to your device so one cranky server can never nuke scores for everyone again.",
-        "iPhone Live TV player got a full Liquid Glass glow-up: tapping a channel goes straight to fullscreen now, with a new PiP / Multiview mini-player / AirPlay bar up top and Brightness, Volume, and a cross-playlist Quality picker (4K/FHD/HD) on the right.",
-        "Bottom-right controls got audio delay & track switching, subtitles + appearance, aspect ratios (Original, Fill, Stretch, 4:3, 21:9), live engine switching, and a sleep timer.",
-        "Bottom-left Info, Matches (filtered to the sports you actually care about), Favorites, Recent, and Replay drawer now uses Lineup's native tab bar, and the 3-bar Lineup logo animates inside the center button while channels load or buffer.",
-        "Sports live stats button is back inside the player, and the Sports/Search filter pills (plus a yellow My Teams pill) finally match the rest of the app's tinted-plate look."
+        "URGENT — update ASAP: ESPN got salty and blocked my server's IP, freezing live NBA, NHL, NFL, and MLB scores at 0-0 all night. Both iPhone and Apple TV now grab scores straight from ESPN on their own, so one cranky server can never nuke scores for everyone again.",
+        "iPhone Live TV player got a full Liquid Glass overhaul: channels launch straight into fullscreen with PiP, a floating Multiview mini-player, AirPlay, Brightness & Volume sliders, and a cross-playlist Quality switcher (4K/FHD/HD).",
+        "Also new in the iPhone player: audio delay & track picker, subtitle settings, aspect ratios (Original, Fill, Stretch, 4:3, 21:9), live engine switching, a sleep timer, and the 3-bar Lineup logo animating while channels load or buffer.",
+        "Info, Matches (filtered to the sports you actually follow), Favorites, Recent, and Replay now live in Lineup's native tab bar, Live Stats is back for sports games, and the Sports/Search pills (plus a yellow My Teams pill) finally match."
       ]
     },
     {
@@ -24,7 +23,10 @@
         "421cfd50fa099f16f579433bd5763e88300d66c5"
       ],
       "notes": [
-        "URGENT — update ASAP: ESPN got salty and blocked my server's IP, which left NBA/NHL/NFL/MLB games frozen at 0-0 all night. Apple TV now fetches live scoreboards straight from ESPN on its own, just like Soccer and College Basketball already do — no more single server freezing scores for everyone."
+        "URGENT — update ASAP: ESPN got salty and blocked my server's IP, freezing live NBA, NHL, NFL, and MLB scores at 0-0 all night. Both iPhone and Apple TV now grab scores straight from ESPN on their own, so one cranky server can never nuke scores for everyone again.",
+        "iPhone Live TV player got a full Liquid Glass overhaul: channels launch straight into fullscreen with PiP, a floating Multiview mini-player, AirPlay, Brightness & Volume sliders, and a cross-playlist Quality switcher (4K/FHD/HD).",
+        "Also new in the iPhone player: audio delay & track picker, subtitle settings, aspect ratios (Original, Fill, Stretch, 4:3, 21:9), live engine switching, a sleep timer, and the 3-bar Lineup logo animating while channels load or buffer.",
+        "Info, Matches (filtered to the sports you actually follow), Favorites, Recent, and Replay now live in Lineup's native tab bar, Live Stats is back for sports games, and the Sports/Search pills (plus a yellow My Teams pill) finally match."
       ]
     },
     {
