@@ -4,6 +4,30 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1372",
+      "sourceSHAs": [
+        "68637eeb98fabd80ca1d9336419eee73362c0770"
+      ],
+      "notes": [
+        "Quick hotfix for the ESPN 403 errors some folks hit right after updating: turns out the app was acting like an over-caffeinated toddler and firing 100+ scoreboard requests a minute (including off-season leagues like MLB in December), which made ESPN put your IP in timeout.",
+        "Added proper per-league caching (45s only when games are actually live, 10m when idle, 30m for off-season leagues, 60m for tomorrow) plus automatic 403/429 backoff so Lineup plays nice and never trips ESPN's rate limiter again."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1107",
+      "sourceSHAs": [
+        "68637eeb98fabd80ca1d9336419eee73362c0770"
+      ],
+      "notes": [
+        "Quick hotfix for the ESPN 403 errors some folks hit right after updating: turns out the app was acting like an over-caffeinated toddler and firing 100+ scoreboard requests a minute (including off-season leagues like MLB in December), which made ESPN put your IP in timeout.",
+        "Added proper per-league caching (45s only when games are actually live, 10m when idle, 30m for off-season leagues, 60m for tomorrow) plus automatic 403/429 backoff so Lineup plays nice and never trips ESPN's rate limiter again."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1370",
       "sourceSHAs": [
         "421cfd50fa099f16f579433bd5763e88300d66c5"
