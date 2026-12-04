@@ -4,6 +4,36 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1392",
+      "sourceSHAs": [
+        "870ad601d4329ee9926aa837fe3f59cc0ca00ea8"
+      ],
+      "notes": [
+        "Fixed the iPhone quality dropdown throwing \"stream unavailable\" when switching versions, turns out it was asking the wrong playlist for the channel lol",
+        "Fixed the iPhone player format badges (2160p50, HDR10, DOLBY ATMOS) wrapping into cursed little vertical stacks",
+        "You can actually scroll down inside Apple TV's player settings now (Info, Stats, Audio details) and raised the menu closer to the top so it stops cutting stuff off",
+        "Fixed Lineup's built-in iPhone remote going completely deaf on the Apple TV stream results screen",
+        "Also heads up, I'm touching grass and taking the weekend off so don't expect any updates till Monday unless the app literally catches fire"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1123",
+      "sourceSHAs": [
+        "870ad601d4329ee9926aa837fe3f59cc0ca00ea8"
+      ],
+      "notes": [
+        "Fixed the iPhone quality dropdown throwing \"stream unavailable\" when switching versions, turns out it was asking the wrong playlist for the channel lol",
+        "Fixed the iPhone player format badges (2160p50, HDR10, DOLBY ATMOS) wrapping into cursed little vertical stacks",
+        "You can actually scroll down inside Apple TV's player settings now (Info, Stats, Audio details) and raised the menu closer to the top so it stops cutting stuff off",
+        "Fixed Lineup's built-in iPhone remote going completely deaf on the Apple TV stream results screen",
+        "Also heads up, I'm touching grass and taking the weekend off so don't expect any updates till Monday unless the app literally catches fire"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1388",
       "sourceSHAs": [
         "1499afa2431ca36b320c5ece06a6ce98bd4a6f46"
