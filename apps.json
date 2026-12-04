@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1392",
+          "date": "2026-12-04T22:00:09Z",
+          "localizedDescription": "• Fixed the iPhone quality dropdown throwing \"stream unavailable\" when switching versions, turns out it was asking the wrong playlist for the channel lol\n• Fixed the iPhone player format badges (2160p50, HDR10, DOLBY ATMOS) wrapping into cursed little vertical stacks\n• You can actually scroll down inside Apple TV's player settings now (Info, Stats, Audio details) and raised the menu closer to the top so it stops cutting stuff off\n• Fixed Lineup's built-in iPhone remote going completely deaf on the Apple TV stream results screen\n• Also heads up, I'm touching grass and taking the weekend off so don't expect any updates till Monday unless the app literally catches fire",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-47426914242/Lineup-iPhone-0.21.0-1392.ipa",
+          "size": 43647871,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1388",
           "date": "2026-12-04T18:44:16Z",
           "localizedDescription": "• Rebuilt the stream picker on iPhone and Apple TV with artwork-tinted backdrops, search, and server filters. No more squinting thru 40 identical release names\n• Streaming shelf cards actually feel alive now, smooth poster transitions with the movie/show logo floating above the service mark\n• Killed the loud color-filled server buttons in Library for a clean Liquid Glass menu, proper server fonts, and fanned poster folders. Also fixed Emby and Jellyfin on Apple TV getting stuck loading forever like they forgot why they walked in the room\n• Apple TV live player finally caught up to iPhone, the built-in Apple TV remote got a sleek matte hardware look, and iPhone's player menus quit lagging or accidentally closing the player mid-tap\n• Live TV playback stops randomly disconnecting/reconnecting now. Fixed false disconnect triggers on stream resets, gave Aether and MPV more breathing room before calling a stream stalled, fixed AIOStreams episode logos, and stopped ESPN from resetting live scores back to 0-0",
@@ -338,15 +347,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-43688756464/Lineup-iPhone-0.19.0-1134.ipa",
           "size": 37997659,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "1126",
-          "date": "2026-11-15T01:00:44Z",
-          "localizedDescription": "• Got two IPTV providers? Each one has its own section in the TV Guide now, with its own favorites, recently watched and all channels. Tap a provider's name to open or close it. Categories go by their own names, without the provider in front.\n• The TV Guide opens right on your categories with no bar on top. You no longer get stuck inside a default category or Favorites, every row opens when you tap it, and list view stops hiding the first channel.\n• Lock the screen while you watch. Tap the lock in the player and touches, swipes and turning the phone are ignored. Hold the lock to unlock.\n• Turn off sports you don't watch, from the Sports tab's league list or Settings. College football rankings stay current, and you can pick AP, Coaches or Playoff in Settings.\n• The live score bar rolls smoothly from game to game, and the extra clock at the top is gone since your phone already shows the time.\n• On an unfolded iPhone Duo, Sports and the TV Guide put their headers up next to the clock. The TV Guide's video preview is bigger, without the large channel name over it.\n• The Library scrolls smoothly again. Posters fit the screen, the artwork fades to black under the ratings, shelves run edge to edge, and landscape collections fill their tiles.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-43657576004/Lineup-iPhone-0.19.0-1126.ipa",
-          "size": 37962178,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -360,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1123",
+          "date": "2026-12-04T21:42:11Z",
+          "localizedDescription": "• Fixed the iPhone quality dropdown throwing \"stream unavailable\" when switching versions, turns out it was asking the wrong playlist for the channel lol\n• Fixed the iPhone player format badges (2160p50, HDR10, DOLBY ATMOS) wrapping into cursed little vertical stacks\n• You can actually scroll down inside Apple TV's player settings now (Info, Stats, Audio details) and raised the menu closer to the top so it stops cutting stuff off\n• Fixed Lineup's built-in iPhone remote going completely deaf on the Apple TV stream results screen\n• Also heads up, I'm touching grass and taking the weekend off so don't expect any updates till Monday unless the app literally catches fire",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47426914189-1/Lineup-tvOS-0.21.0-1123.ipa",
+          "size": 53711354,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1118",
@@ -502,15 +511,6 @@
           "localizedDescription": "• Set Up with iPhone looks like the rest of the app and stays up until your channels and library have loaded, then says you're all set. Everything comes over in one go.\n• The TV Guide opens on your categories, like on iPhone: Favorites, Recently Watched, All Channels, then the rest. Moving across the tab bar no longer drops you into it.\n• College basketball is here, with the latest Top 25 and every Division I team to follow. Choose which sports show up, and which Top 25 you see, in Settings under Sports.\n• Choose a Channel lists every channel carrying a game, so a UFC card shows all of its channels.\n• If the app ever closes on its own, the Playback Log says so next time, along with what was playing.",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-43688756322-1/Lineup-tvOS-0.19.0-854.ipa",
           "size": 50235416,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "843",
-          "date": "2026-11-15T00:38:32Z",
-          "localizedDescription": "• The TV Guide's channel menu starts with Favorites, Recently Watched and All Channels, then your categories. Recently Watched is new here.\n• Turn off sports you don't watch in Settings, under Sports. They drop out of the Sports tab and its sport filter.\n• Pick which college football ranking shows next to teams: AP, which is the default, Coaches or Playoff. Rankings stay current.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-43657576015-1/Lineup-tvOS-0.19.0-843.ipa",
-          "size": 50135159,
           "minOSVersion": "18.0"
         }
       ]
