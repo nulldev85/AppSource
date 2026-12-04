@@ -4,6 +4,36 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1388",
+      "sourceSHAs": [
+        "1499afa2431ca36b320c5ece06a6ce98bd4a6f46"
+      ],
+      "notes": [
+        "Rebuilt the stream picker on iPhone and Apple TV with artwork-tinted backdrops, search, and server filters. No more squinting thru 40 identical release names",
+        "Streaming shelf cards actually feel alive now, smooth poster transitions with the movie/show logo floating above the service mark",
+        "Killed the loud color-filled server buttons in Library for a clean Liquid Glass menu, proper server fonts, and fanned poster folders. Also fixed Emby and Jellyfin on Apple TV getting stuck loading forever like they forgot why they walked in the room",
+        "Apple TV live player finally caught up to iPhone, the built-in Apple TV remote got a sleek matte hardware look, and iPhone's player menus quit lagging or accidentally closing the player mid-tap",
+        "Live TV playback stops randomly disconnecting/reconnecting now. Fixed false disconnect triggers on stream resets, gave Aether and MPV more breathing room before calling a stream stalled, fixed AIOStreams episode logos, and stopped ESPN from resetting live scores back to 0-0"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1118",
+      "sourceSHAs": [
+        "1499afa2431ca36b320c5ece06a6ce98bd4a6f46"
+      ],
+      "notes": [
+        "Rebuilt the stream picker on iPhone and Apple TV with artwork-tinted backdrops, search, and server filters. No more squinting thru 40 identical release names",
+        "Streaming shelf cards actually feel alive now, smooth poster transitions with the movie/show logo floating above the service mark",
+        "Killed the loud color-filled server buttons in Library for a clean Liquid Glass menu, proper server fonts, and fanned poster folders. Also fixed Emby and Jellyfin on Apple TV getting stuck loading forever like they forgot why they walked in the room",
+        "Apple TV live player finally caught up to iPhone, the built-in Apple TV remote got a sleek matte hardware look, and iPhone's player menus quit lagging or accidentally closing the player mid-tap",
+        "Live TV playback stops randomly disconnecting/reconnecting now. Fixed false disconnect triggers on stream resets, gave Aether and MPV more breathing room before calling a stream stalled, fixed AIOStreams episode logos, and stopped ESPN from resetting live scores back to 0-0"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1372",
       "sourceSHAs": [
         "68637eeb98fabd80ca1d9336419eee73362c0770"
