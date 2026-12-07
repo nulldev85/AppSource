@@ -4,6 +4,34 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1460",
+      "sourceSHAs": [
+        "815f3b1e1ec837af2ead41770528bb504dc8db06"
+      ],
+      "notes": [
+        "Touched up the TV Guide on iPhone and Apple TV a bit (nothing crazy, just smoother scrolling, dynamic backdrops, and a nicer layout).",
+        "Added a few themes, Simkl sync, and a Content menu on iPhone.",
+        "Fixed Send to Apple TV so it stops staring at you saying \"Reconnecting…\" forever.",
+        "Swapped out the Search genre artwork and squashed a handful of annoying bugs (Continue Watching art, random black subtitle boxes, and chatty spoilers)."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1170",
+      "sourceSHAs": [
+        "815f3b1e1ec837af2ead41770528bb504dc8db06"
+      ],
+      "notes": [
+        "Touched up the TV Guide on iPhone and Apple TV a bit (nothing crazy, just smoother scrolling, dynamic backdrops, and a nicer layout).",
+        "Added a few themes, Simkl sync, and a Content menu on iPhone.",
+        "Fixed Send to Apple TV so it stops staring at you saying \"Reconnecting…\" forever.",
+        "Swapped out the Search genre artwork and squashed a handful of annoying bugs (Continue Watching art, random black subtitle boxes, and chatty spoilers)."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1392",
       "sourceSHAs": [
         "870ad601d4329ee9926aa837fe3f59cc0ca00ea8"
