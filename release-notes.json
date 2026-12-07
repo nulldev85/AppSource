@@ -2,6 +2,22 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "bundleIdentifier": "com.elmat.NullSign",
+      "version": "2.0.0",
+      "buildVersion": "89",
+      "sourceSHAs": [
+        "7ed64cf12d44953f6b56e36847102c2b94dd7d29"
+      ],
+      "notes": [
+        "Certificates: search, reorder, and a heads-up before one expires.",
+        "Deleted something by accident? There's Undo now.",
+        "Failed downloads stick around with a Retry button.",
+        "Save your signing options as presets.",
+        "Library sorting, plus a search bar in Settings.",
+        "Custom User-Agent, per source if you want."
+      ]
+    },
+    {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
       "buildVersion": "1460",
