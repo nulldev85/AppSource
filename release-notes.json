@@ -20,6 +20,32 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1474",
+      "sourceSHAs": [
+        "a483913e691003e3b66fddd77153493ac4b381d8"
+      ],
+      "notes": [
+        "Apple TV's Sports tab got a makeover: pick a day up top, one row per league, a backdrop that follows whatever game you're on, and a little pregame screen. Still nice and dark, relax.",
+        "On iPhone, Game Center in portrait keeps the video up top now, with a tiny score tab you can tuck out of the way.",
+        "The Apple TV tab bar quit dragging its feet, and the iPhone app doesn't work as hard in the background."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1186",
+      "sourceSHAs": [
+        "a483913e691003e3b66fddd77153493ac4b381d8"
+      ],
+      "notes": [
+        "Apple TV's Sports tab got a makeover: pick a day up top, one row per league, a backdrop that follows whatever game you're on, and a little pregame screen. Still nice and dark, relax.",
+        "On iPhone, Game Center in portrait keeps the video up top now, with a tiny score tab you can tuck out of the way.",
+        "The Apple TV tab bar quit dragging its feet, and the iPhone app doesn't work as hard in the background."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1460",
       "sourceSHAs": [
         "815f3b1e1ec837af2ead41770528bb504dc8db06"
