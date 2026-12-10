@@ -458,15 +458,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-45075790616-1/Lineup-tvOS-0.20.0-980.ipa",
           "size": 52142772,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "969",
-          "date": "2026-11-21T23:15:23Z",
-          "localizedDescription": "• If live TV and sports felt laggy no matter which player you picked, yeah that was on me. The app was basically fighting itself in the background. I paused background IPTV catalog and EPG refreshes during fullscreen and multiview, stopped Ambient Glow from taking live video screenshots every 2.5 seconds, cut out a bunch of main-thread clock and display-link spam, fixed the tvOS audio session, and gave VLC, Aether, and MPV real live buffers (4s VLC cache, 64 MiB MPV cache with auto-reconnect, and stopped forcing fast-zap on Aether for Apple TV).\n• Redesigned the whole Apple TV app to match the new iPhone look. New top bar, smaller refresh toast, cleaner Sports cards with OT and CLOSE tags, better score contrast, channel pills, collapsible Final Scores, and real league logos in the All Sports picker.\n• Added Manage Categories to the TV Guide with search, Show All / Hide All, and quick one-click Select toggles that sync with iPhone, so hiding 30 IPTV categories you'll never touch doesn't take all afternoon.\n• TV Guide got quick-access cards, real category icons, NEW and UHD badges, and Up Next previews. Settings also got the new side-by-side Live TV and Media Servers status cards with real Silo, Emby, and Jellyfin logos.\n• Rewrote how tvOS loads Library posters so you stop getting random gray boxes, added TMDB fallback art and green watched badges, brought Recent Searches to Apple TV, and fixed Genre Browse showing duplicate titles.\n• Pressing Up from Sports or Library actually gets you back to the top nav bar now instead of trapping you there until you give up and hit Back.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-44958861305-1/Lineup-tvOS-0.19.0-969.ipa",
-          "size": 51962962,
-          "minOSVersion": "18.0"
         }
       ]
     }
