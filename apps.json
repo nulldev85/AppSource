@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1486",
+          "date": "2026-12-11T08:25:07Z",
+          "localizedDescription": "• Apple TV only, again. iPhone's just here for moral support.\n• Scrolling sideways through a Sports row stopped skipping cards and snapping you back to the start. One press, one card, like a normal remote.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-48738215658/Lineup-iPhone-0.21.0-1486.ipa",
+          "size": 43466030,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1484",
           "date": "2026-12-10T21:55:28Z",
           "localizedDescription": "• This one's all Apple TV. iPhone just tagged along and grabbed the artwork fix on the way out.\n• Apple TV quit faceplanting. Big Emby and Jellyfin libraries don't eat all its memory anymore, and the Sports tab opens without a fight.\n• Sports remembers where you were. Back out of a pregame and you're on the same game and day, not some random Saturday. It opens on Today, and pressing Down actually goes down now.\n• Live Now and My Teams finally have names, the league pills under Other leagues are reachable, and past days load instantly instead of pestering the scoreboard every visit.\n• Continue Watching shows actual artwork instead of sad empty cards, especially on Silo. Also, Back now gets you out of Sports Shelf Order. Sorry about that one.",
@@ -329,15 +338,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-44860403610/Lineup-iPhone-0.19.0-1224.ipa",
           "size": 39364178,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.19.0",
-          "buildVersion": "1222",
-          "date": "2026-11-20T17:49:27Z",
-          "localizedDescription": "• Live TV gets a moment to catch its breath while data is still coming in. We’ve retired the panic button that kept restarting the stream.\n• If a live stream URL gives up, Lineup tries another one from your provider before firing the entire playback engine.\n• A movie that disconnects halfway through stays in Continue Watching. Nice try, credits.\n• Silo search results now look up the playable files. A very good place to look for something to play.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-44781996907/Lineup-iPhone-0.19.0-1222.ipa",
-          "size": 38780576,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -351,6 +351,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1209",
+          "date": "2026-12-11T08:07:24Z",
+          "localizedDescription": "• Apple TV only, again. iPhone's just here for moral support.\n• Scrolling sideways through a Sports row stopped skipping cards and snapping you back to the start. One press, one card, like a normal remote.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-48738215730-1/Lineup-tvOS-0.21.0-1209.ipa",
+          "size": 52815311,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1205",
@@ -457,15 +466,6 @@
           "localizedDescription": "• Took another swing at TV Guide navigation. Pressing down should move one channel at a time, and pressing right should stay in your row instead of taking a scenic detour through the channel below. Still early days, so tell me if it gets weird.\n• Steering the guide with the iPhone remote should stop moving two spots for every one you asked for.\n• In My Teams, the highlight now follows your remote down the league list, instead of staying glued to whatever league you last clicked.\n• Added a Recently Watched switch in Settings under Live TV. Turn it off and the list is cleared and stays empty, so whatever you watched last night stays between you and the couch.\n• Playlist categories should keep your provider's order instead of getting shuffled every time the app opens.",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-45132254456-1/Lineup-tvOS-0.20.0-986.ipa",
           "size": 52142278,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.20.0",
-          "buildVersion": "980",
-          "date": "2026-11-22T22:30:46Z",
-          "localizedDescription": "• Added local Wi-Fi Apple TV Remote host support so Lineup on your iPhone can navigate the app with its circular clickpad, control playback and Playback Options, switch engines live, jump tabs, type straight into Search, and hand off whatever you're watching on your phone.\n• Channels you've watched now show real playback-verified quality badges (4K60, 1080p60, HDR, DV, 5.1, etc.) in Where to Watch and the TV Guide header based on the actual decoded stream.\n• Tinted the Apple TV player seek bar and catch-up timeline with your selected accent color from Settings instead of plain white.\n• Overhauled Live Stats Auto Sync for faster, more reliable scoreboard clock matching across sports, and cleaned up the Library hero header.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-45075790616-1/Lineup-tvOS-0.20.0-980.ipa",
-          "size": 52142772,
           "minOSVersion": "18.0"
         }
       ]
