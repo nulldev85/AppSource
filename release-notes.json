@@ -20,6 +20,30 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1486",
+      "sourceSHAs": [
+        "af394d5d5ec515fe2f1716bcd574160933c7cfaa"
+      ],
+      "notes": [
+        "Apple TV only, again. iPhone's just here for moral support.",
+        "Scrolling sideways through a Sports row stopped skipping cards and snapping you back to the start. One press, one card, like a normal remote."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1209",
+      "sourceSHAs": [
+        "af394d5d5ec515fe2f1716bcd574160933c7cfaa"
+      ],
+      "notes": [
+        "Apple TV only, again. iPhone's just here for moral support.",
+        "Scrolling sideways through a Sports row stopped skipping cards and snapping you back to the start. One press, one card, like a normal remote."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1484",
       "sourceSHAs": [
         "5ba0e46cda13a08e16d0ad12c2af8d656b5d865a"
