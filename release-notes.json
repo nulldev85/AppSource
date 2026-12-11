@@ -20,6 +20,36 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1484",
+      "sourceSHAs": [
+        "5ba0e46cda13a08e16d0ad12c2af8d656b5d865a"
+      ],
+      "notes": [
+        "This one's all Apple TV. iPhone just tagged along and grabbed the artwork fix on the way out.",
+        "Apple TV quit faceplanting. Big Emby and Jellyfin libraries don't eat all its memory anymore, and the Sports tab opens without a fight.",
+        "Sports remembers where you were. Back out of a pregame and you're on the same game and day, not some random Saturday. It opens on Today, and pressing Down actually goes down now.",
+        "Live Now and My Teams finally have names, the league pills under Other leagues are reachable, and past days load instantly instead of pestering the scoreboard every visit.",
+        "Continue Watching shows actual artwork instead of sad empty cards, especially on Silo. Also, Back now gets you out of Sports Shelf Order. Sorry about that one."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1205",
+      "sourceSHAs": [
+        "5ba0e46cda13a08e16d0ad12c2af8d656b5d865a"
+      ],
+      "notes": [
+        "This one's all Apple TV. iPhone just tagged along and grabbed the artwork fix on the way out.",
+        "Apple TV quit faceplanting. Big Emby and Jellyfin libraries don't eat all its memory anymore, and the Sports tab opens without a fight.",
+        "Sports remembers where you were. Back out of a pregame and you're on the same game and day, not some random Saturday. It opens on Today, and pressing Down actually goes down now.",
+        "Live Now and My Teams finally have names, the league pills under Other leagues are reachable, and past days load instantly instead of pestering the scoreboard every visit.",
+        "Continue Watching shows actual artwork instead of sad empty cards, especially on Silo. Also, Back now gets you out of Sports Shelf Order. Sorry about that one."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1474",
       "sourceSHAs": [
         "a483913e691003e3b66fddd77153493ac4b381d8"
