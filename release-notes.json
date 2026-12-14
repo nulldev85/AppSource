@@ -2,6 +2,34 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
+      "buildVersion": "1522",
+      "sourceSHAs": [
+        "b3d2f6779416cd31c08203995c3d4ac7369ac733"
+      ],
+      "notes": [
+        "Completely overhauled the Apple TV Sports tab and Pregame screen (dynamic backdrops, day picker, custom shelf order, the works) and threw the day picker + new Pregame screen onto iPhone too so nobody feels left out.",
+        "Added 12 themes, a Font picker (yes, IBM Plex Mono is in there now), and an opt-in Christmas Theme with twinkling lights and snow — turn it on in Appearance if you're feeling festive, or ignore it if you're a Grinch.",
+        "Fixed the iPhone player so portrait live stats stop blocking the actual game, plus added edge swipes for brightness/volume, hold-to-2x speed, and a Sleep Timer for when you swear you're only watching one more episode.",
+        "Taught Apple TV Silo playback how to actually reconnect instead of staring at \"Reconnecting…\" for all eternity, sped up the Apple TV tab bar, and fixed the standard iPhone tab bar actually taking you home when you tap it."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1233",
+      "sourceSHAs": [
+        "b3d2f6779416cd31c08203995c3d4ac7369ac733"
+      ],
+      "notes": [
+        "Completely overhauled the Apple TV Sports tab and Pregame screen (dynamic backdrops, day picker, custom shelf order, the works) and threw the day picker + new Pregame screen onto iPhone too so nobody feels left out.",
+        "Added 12 themes, a Font picker (yes, IBM Plex Mono is in there now), and an opt-in Christmas Theme with twinkling lights and snow — turn it on in Appearance if you're feeling festive, or ignore it if you're a Grinch.",
+        "Fixed the iPhone player so portrait live stats stop blocking the actual game, plus added edge swipes for brightness/volume, hold-to-2x speed, and a Sleep Timer for when you swear you're only watching one more episode.",
+        "Taught Apple TV Silo playback how to actually reconnect instead of staring at \"Reconnecting…\" for all eternity, sped up the Apple TV tab bar, and fixed the standard iPhone tab bar actually taking you home when you tap it."
+      ]
+    },
+    {
       "bundleIdentifier": "com.elmat.NullSign",
       "version": "2.0.0",
       "buildVersion": "89",
