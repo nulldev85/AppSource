@@ -70,7 +70,7 @@ class DiscordReleaseNotificationTests(unittest.TestCase):
         self.assertEqual(no_ping["allowed_mentions"], {"parse": []})
         embed = no_ping["embeds"][0]
         self.assertEqual(embed["title"], "Lineup 0.19.0 (1231)")
-        self.assertEqual(embed["url"], "https://nulldev85.github.io/#lineup")
+        self.assertEqual(embed["url"], "https://nullsapps.github.io/#lineup")
         self.assertNotIn("github.com", str(embed["fields"]))
         self.assertIn("Faster Live Stats sync.", embed["description"])
 

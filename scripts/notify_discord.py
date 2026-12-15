@@ -23,17 +23,17 @@ APP_PRESENTATION: dict[str, dict[str, Any]] = {
     "com.nulldev85.NullSports.iOS": {
         "platform": "iPhone",
         "color": 0xFF3B4E,
-        "url": "https://nulldev85.github.io/#lineup",
+        "url": "https://nullsapps.github.io/#lineup",
     },
     "com.nulldev85.NullSports": {
         "platform": "Apple TV",
         "color": 0xFF3B4E,
-        "url": "https://nulldev85.github.io/#lineup",
+        "url": "https://nullsapps.github.io/#lineup",
     },
     "com.elmat.NullSign": {
         "platform": "iOS",
         "color": 0x1C9BFF,
-        "url": "https://nulldev85.github.io/#nullsign",
+        "url": "https://nullsapps.github.io/#nullsign",
     },
 }
 
@@ -98,7 +98,7 @@ def build_payload(
     bundle = app.get("bundleIdentifier", "")
     style = APP_PRESENTATION.get(
         bundle,
-        {"platform": "Apple", "color": 0xE4E4E7, "url": "https://nulldev85.github.io"},
+        {"platform": "Apple", "color": 0xE4E4E7, "url": "https://nullsapps.github.io"},
     )
     name = app.get("name", bundle)
     version = release.get("version", "")
@@ -117,7 +117,7 @@ def build_payload(
     fields.append(
         {
             "name": "Get It",
-            "value": f"Update in **NullSign** or grab the IPA at [nulldev85.github.io]({style['url']})",
+            "value": f"Update in **NullSign** or grab the IPA at [nullsapps.github.io]({style['url']})",
             "inline": False,
         }
     )
