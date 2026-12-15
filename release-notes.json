@@ -4,6 +4,34 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1544",
+      "sourceSHAs": [
+        "c34f890aa96f2e91b0be6b986e9839c524557d8e"
+      ],
+      "notes": [
+        "Featured games on Sports now only rotate between teams you actually follow.",
+        "Library shows whether a title is in your playlist, with a new Settings toggle to hide the ones that aren't.",
+        "Replaced the Search genre cards with real movie posters.",
+        "Cleaned up some background lag on iOS and tvOS."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1256",
+      "sourceSHAs": [
+        "c34f890aa96f2e91b0be6b986e9839c524557d8e"
+      ],
+      "notes": [
+        "Featured games on Sports now only rotate between teams you actually follow.",
+        "Library shows whether a title is in your playlist, with a new Settings toggle to hide the ones that aren't.",
+        "Replaced the Search genre cards with real movie posters.",
+        "Cleaned up some background lag on iOS and tvOS."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1522",
       "sourceSHAs": [
         "b3d2f6779416cd31c08203995c3d4ac7369ac733"
