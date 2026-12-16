@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1566",
+          "date": "2026-12-16T01:31:10Z",
+          "localizedDescription": "• Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.\n• Added live Cricket coverage for major televised leagues and international matches.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-49685554058/Lineup-iPhone-0.21.0-1566.ipa",
+          "size": 44379687,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1544",
           "date": "2026-12-15T09:03:08Z",
           "localizedDescription": "• Featured games on Sports now only rotate between teams you actually follow.\n• Library shows whether a title is in your playlist, with a new Settings toggle to hide the ones that aren't.\n• Replaced the Search genre cards with real movie posters.\n• Cleaned up some background lag on iOS and tvOS.",
@@ -351,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1279",
+          "date": "2026-12-16T00:59:38Z",
+          "localizedDescription": "• Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.\n• Added live Cricket coverage for major televised leagues and international matches.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-49685554090-1/Lineup-tvOS-0.21.0-1279.ipa",
+          "size": 53521111,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1256",
