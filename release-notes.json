@@ -84,6 +84,17 @@
     {
       "bundleIdentifier": "com.elmat.NullSign",
       "version": "2.0.0",
+      "buildVersion": "90",
+      "sourceSHAs": [
+        "f4cb70bc6c1bc1a375b77756cca1087719dbdb25"
+      ],
+      "notes": [
+        "Apple TV installs are way faster now. I cut out the extra connection handshakes and sped up how apps upload over WiFi so big tvOS installs stop dragging."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.elmat.NullSign",
+      "version": "2.0.0",
       "buildVersion": "89",
       "sourceSHAs": [
         "7ed64cf12d44953f6b56e36847102c2b94dd7d29"
