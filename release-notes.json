@@ -4,6 +4,30 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1566",
+      "sourceSHAs": [
+        "4afeb286dc5370f8c48323946afb0022b91fe7ab"
+      ],
+      "notes": [
+        "Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.",
+        "Added live Cricket coverage for major televised leagues and international matches."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1279",
+      "sourceSHAs": [
+        "4afeb286dc5370f8c48323946afb0022b91fe7ab"
+      ],
+      "notes": [
+        "Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.",
+        "Added live Cricket coverage for major televised leagues and international matches."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1544",
       "sourceSHAs": [
         "c34f890aa96f2e91b0be6b986e9839c524557d8e"
