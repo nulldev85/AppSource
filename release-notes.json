@@ -4,9 +4,23 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
-      "buildVersion": "1591",
+      "buildVersion": "1593",
       "sourceSHAs": [
-        "b13832361ee613ba7d7fe596864d06a17e117706"
+        "39d4b99c4130e3bd16519bfb641b8fe811f92d2d"
+      ],
+      "notes": [
+        "Every Library shelf (including VOD) can now be reordered and hidden.",
+        "Added external player support (Infuse, VLC, VidHub, SenPlayer, Outplayer) with automatic watch history pickup when you come back.",
+        "Big speed and smoothness pass across Sports, Library, Search, and TV Guide on iPhone and Apple TV.",
+        "Fixed the stuck Silo sync banner on Apple TV and upgraded the Christmas lights to match the website."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1306",
+      "sourceSHAs": [
+        "39d4b99c4130e3bd16519bfb641b8fe811f92d2d"
       ],
       "notes": [
         "Every Library shelf (including VOD) can now be reordered and hidden.",
