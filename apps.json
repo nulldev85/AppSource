@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1593",
+          "date": "2026-12-20T09:15:06Z",
+          "localizedDescription": "• hide and reorder any library shelf now, yes even VOD\n• external players (Infuse, VLC, VidHub, SenPlayer, Outplayer) + watch history pickup\n• way faster scrolling and navigation on iOS and tvOS\n• evicted that stuck Silo error banner on tvOS\n• better Christmas lights",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-50603257736/Lineup-iPhone-0.21.0-1593.ipa",
+          "size": 44447388,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1566",
           "date": "2026-12-16T01:31:10Z",
           "localizedDescription": "• Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.\n• Added live Cricket coverage for major televised leagues and international matches.",
@@ -338,15 +347,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-45132254486/Lineup-iPhone-0.20.0-1245.ipa",
           "size": 40117258,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.20.0",
-          "buildVersion": "1240",
-          "date": "2026-11-22T22:37:03Z",
-          "localizedDescription": "• Added a built-in Apple TV Remote right inside Lineup. Whenever your Apple TV is running Lineup on the same Wi-Fi, a remote icon pops up in the top bar across every tab with a circular clickpad for navigating the TV app, playback and engine switching (Aether, VLC, MPV), typing straight into Apple TV Search from your phone keyboard, quick favorite channels, and one-tap Send to TV handoff.\n• Channels you've actually watched now earn real playback-verified quality badges (4K60, 1080p60, HDR, DV, 5.1, etc.) in Where to Watch and the TV Guide instead of trusting whatever fake label your IPTV provider typed into the channel name.\n• Overhauled Live Stats Auto Sync so scoreboard clock matching locks on faster and stays accurate across sports, including sub-minute crunch time and multi-clock broadcasts.\n• Cleaned up the Library hero by removing the extra catalog eyebrow above the title.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-45075790633/Lineup-iPhone-0.20.0-1240.ipa",
-          "size": 40108161,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -360,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1306",
+          "date": "2026-12-20T08:55:24Z",
+          "localizedDescription": "• hide and reorder any library shelf now, yes even VOD\n• external players (Infuse, VLC, VidHub, SenPlayer, Outplayer) + watch history pickup\n• way faster scrolling and navigation on iOS and tvOS\n• evicted that stuck Silo error banner on tvOS\n• better Christmas lights",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-50603257754-1/Lineup-tvOS-0.21.0-1306.ipa",
+          "size": 53569590,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1304",
