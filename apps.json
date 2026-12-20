@@ -362,6 +362,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1304",
+          "date": "2026-12-20T08:21:20Z",
+          "localizedDescription": "• Every Library shelf (including VOD) can now be reordered and hidden.\n• Added external player support (Infuse, VLC, VidHub, SenPlayer) with automatic watch history pickup when you come back.\n• Big speed and smoothness pass across Sports, Library, Search, and TV Guide on iPhone and Apple TV.\n• Fixed the stuck Silo sync banner on Apple TV and upgraded the Christmas lights to match the website.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-50599616680-1/Lineup-tvOS-0.21.0-1304.ipa",
+          "size": 53569592,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1279",
           "date": "2026-12-16T00:59:38Z",
           "localizedDescription": "• Availability badges now show up on movie & show pages too and list every server or playlist that actually has the title.\n• Added live Cricket coverage for major televised leagues and international matches.",
@@ -466,15 +475,6 @@
           "localizedDescription": "• The Library got a glow-up: on iPhone it takes on the colors of whatever you're looking at, and on Apple TV it's full-screen artwork, one row at a time. Your movies finally have a vibe.\n• Continue Watching and Up Next got cleaned up: time left on one line, names underneath, and your server's landscape art if it has any.\n• Posters stopped changing their minds every time you scroll.\n• The player shows the title's logo now, and on iPhone there's More Like This, for when you're 20 minutes in and already regretting your choice.\n• Pick your default audio and subtitle languages in Settings. Shows still remember what you chose for them, so no relitigating every episode.\n• Landscape Posters is a thing now, for the wide-card people. You know who you are.\n• iPhone Settings fits on one screen. Skip Intro lives under Playback now, where it should've been all along.\n• Sports cards are darker with bigger logos, and the Apple TV buttons quit flashbanging you in white.\n• AetherEngine update: faster starts, and MKVs hoarding subtitle fonts don't make you wait anymore.",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-46811670247-1/Lineup-tvOS-0.21.0-1099.ipa",
           "size": 53529279,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "1032",
-          "date": "2026-11-28T12:08:31Z",
-          "localizedDescription": "• Sports Tab Overhaul: Same big upgrade on TV—horizontal league bar up top, featured matchup banner, and head-to-head team-color cards with ghosted crests.\n• Caught Up to iOS: Silo Audiobooks with a full-screen player, Authors/Narrators/Series browsing, full Silo Search, and the Show Search Genres toggle.\n• Visible Focus: Added crisp glass edges and a proper lift so you don't have to squint from across the room guessing where the remote is.\n• TV Guide Cleanup: Toned down the dark fade hiding the first show, killed the weird hover brackets and snap-back jank, and stopped 4-minute shows from dumping their NEW badge onto the next title. Did not touch navigation—nobody panic.\n• Live Remote & Fixes: Streams live artwork to the new iPhone remote, fixed Show Duplicate Channels, and updated the Lineup and Silo library colors.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-46141935934-1/Lineup-tvOS-0.21.0-1032.ipa",
-          "size": 52985584,
           "minOSVersion": "18.0"
         }
       ]
