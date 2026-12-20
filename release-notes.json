@@ -4,9 +4,9 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
-      "buildVersion": "1589",
+      "buildVersion": "1591",
       "sourceSHAs": [
-        "eb205d7df66212f57c25fdaca69e06e29afa2552"
+        "b13832361ee613ba7d7fe596864d06a17e117706"
       ],
       "notes": [
         "Every Library shelf (including VOD) can now be reordered and hidden.",
@@ -18,9 +18,9 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports",
       "version": "0.21.0",
-      "buildVersion": "1302",
+      "buildVersion": "1304",
       "sourceSHAs": [
-        "eb205d7df66212f57c25fdaca69e06e29afa2552"
+        "b13832361ee613ba7d7fe596864d06a17e117706"
       ],
       "notes": [
         "Every Library shelf (including VOD) can now be reordered and hidden.",
