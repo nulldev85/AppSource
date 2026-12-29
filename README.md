@@ -17,8 +17,8 @@ Each IPA is published under its app, version and build, such as
 `Lineup-iPhone-0.19.0-956.ipa`, so a downloaded file says which build it is.
 Builds mirrored before that keep the name they were first published under.
 
-The source's own icon, `icons/source.png`, is the supplied dotted N artwork
-with "Null's Apps" beneath it. Replace that file to change the repository icon
+The source's own icon, `icons/source.png`, is the handwritten N from the
+website, drawn by its `fonts/icon.html`. Replace that file to change the repository icon
 shown in signers. The updater preserves the artwork and versions its URL from
 the file's contents so refreshed sources can fetch a changed icon.
 
