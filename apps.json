@@ -476,15 +476,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47037023866-1/Lineup-tvOS-0.21.0-1103.ipa",
           "size": 53534545,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "1099",
-          "date": "2026-12-02T04:59:43Z",
-          "localizedDescription": "• The Library got a glow-up: on iPhone it takes on the colors of whatever you're looking at, and on Apple TV it's full-screen artwork, one row at a time. Your movies finally have a vibe.\n• Continue Watching and Up Next got cleaned up: time left on one line, names underneath, and your server's landscape art if it has any.\n• Posters stopped changing their minds every time you scroll.\n• The player shows the title's logo now, and on iPhone there's More Like This, for when you're 20 minutes in and already regretting your choice.\n• Pick your default audio and subtitle languages in Settings. Shows still remember what you chose for them, so no relitigating every episode.\n• Landscape Posters is a thing now, for the wide-card people. You know who you are.\n• iPhone Settings fits on one screen. Skip Intro lives under Playback now, where it should've been all along.\n• Sports cards are darker with bigger logos, and the Apple TV buttons quit flashbanging you in white.\n• AetherEngine update: faster starts, and MKVs hoarding subtitle fonts don't make you wait anymore.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-46811670247-1/Lineup-tvOS-0.21.0-1099.ipa",
-          "size": 53529279,
-          "minOSVersion": "18.0"
         }
       ]
     }
