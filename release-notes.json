@@ -2,6 +2,22 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "bundleIdentifier": "com.elmat.NullSign",
+      "version": "2.0.0",
+      "buildVersion": "91",
+      "sourceSHAs": [
+        "edec82cee6a99a45843532bf430ff8d77cadf9a4"
+      ],
+      "notes": [
+        "Files and Downloads get their own tabs now. Your stuff finally has a home.",
+        "Sources got a glow-up: favorite repos and apps, make groups, hide apps you never want to see again, and add GitHub repos as sources.",
+        "Offload apps you're not using. They stay in your Library and come back with one tap.",
+        "Deleting stuff asks first now, and History remembers what you installed so you don't have to.",
+        "Home Screen widgets for your certificate, updates and downloads.",
+        "New toasts, a fresh Web Manager, and those link banners repos stuck at the top of the Apps tab are gone. You're welcome."
+      ]
+    },
+    {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
       "buildVersion": "1593",
