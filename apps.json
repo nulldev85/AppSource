@@ -23,6 +23,15 @@
       "versions": [
         {
           "version": "2.0.0",
+          "buildVersion": "102",
+          "date": "2026-12-31T03:17:04Z",
+          "localizedDescription": "• Fixed the Update button. It was downloading your update and then just... leaving it there. My bad.\n• The new look was supposed to drop earlier, but I wasn't completely happy with it yet. Now I am. Perfectionism is a disease.\n• New Apps page. Everything from all your repos, sorted by category, with the latest version up front. Scrolling through 4,000 apps is no longer a hobby.\n• App pages got a glow up. The icon floats now. Does it need to? No. Are you going to stare at it? Yes.\n• Tabs steal their colors from the icons inside them. They look better than your home screen.\n• Your repo list moved to Settings > Sources > Repositories. It's not gone, put the pitchfork down.\n• Everything's faster too.",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsign-source-52890387385/NullSign-2.0.0-102.ipa",
+          "size": 24791684,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.0.0",
           "buildVersion": "91",
           "date": "2026-12-30T09:58:48Z",
           "localizedDescription": "• Files and Downloads finally got their own tabs. Your downloads used to just kinda float around somewhere. Now they have an address.\n• Sources got a makeover. Favorite your repos and apps, toss them into groups, hide that one app you're sick of scrolling past, and add GitHub repos as sources.\n• Offload apps you're not using. They keep their spot in your Library and come right back with one tap.\n• Deleting stuff asks \"you sure?\" first now, because fat thumbs are real (mine). There's also a History so you can see what you installed at 2am.\n• Home Screen widgets for your cert, updates and downloads, so you can stress about your expiration date without even opening the app.\n• Also new toasts and a cleaner Web Manager, because why not.",
