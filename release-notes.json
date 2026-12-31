@@ -2,22 +2,6 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "bundleIdentifier": "com.elmat.NullSign",
-      "version": "2.0.0",
-      "buildVersion": "102",
-      "sourceSHAs": [
-        "665f1aa37bbfddbe84b2bd8dbe9b6a0db31e462e"
-      ],
-      "notes": [
-        "Fixed the Update button. It was downloading your update and then just... leaving it there. My bad.",
-        "New Apps page. Everything from all your repos, sorted by category, with the latest version up front. Scrolling through 4,000 apps is no longer a hobby.",
-        "App pages got a glow up. The icon floats now. Does it need to? No. Are you going to stare at it? Yes.",
-        "Tabs steal their colors from the icons inside them. They look better than your home screen.",
-        "Your repo list moved to Settings > Sources > Repositories. It's not gone, put the pitchfork down.",
-        "Everything's faster too."
-      ]
-    },
-    {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
       "buildVersion": "1618",
