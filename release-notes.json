@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
+      "buildVersion": "1618",
+      "sourceSHAs": [
+        "0667d9b778f6f2251a9948504acb2d7000d13442"
+      ],
+      "notes": [
+        "live audio drifting out of sync (AetherEngine): it checks itself now and resyncs. if you still have to mash Live, tell me which channel",
+        "live channels start playing at ~2.5s of buffer instead of sitting on a frozen frame. little faster, still working on it",
+        "tvOS: themes, no more white focus frame, bigger text, and player controls that don't lag",
+        "tvOS: fixed the blank Continue Watching cards",
+        "iOS: slimmer player menu, and the player finally fits the screen it's on",
+        "iOS: Guide categories collapse with one provider, and stay collapsed",
+        "AetherEngine 7.87.0. also the snow is gone, it's basically January"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1337",
+      "sourceSHAs": [
+        "65c183b9ebaf51426f8bbe5f6c61036bc8c65e3b"
+      ],
+      "notes": [
+        "live audio drifting out of sync (AetherEngine): it checks itself now and resyncs. if you still have to mash Live, tell me which channel",
+        "live channels start playing at ~2.5s of buffer instead of sitting on a frozen frame. little faster, still working on it",
+        "tvOS: themes, no more white focus frame, bigger text, and player controls that don't lag",
+        "tvOS: fixed the blank Continue Watching cards",
+        "iOS: slimmer player menu, and the player finally fits the screen it's on",
+        "iOS: Guide categories collapse with one provider, and stay collapsed",
+        "AetherEngine 7.87.0. also the snow is gone, it's basically January"
+      ]
+    },
+    {
       "bundleIdentifier": "com.elmat.NullSign",
       "version": "2.0.0",
       "buildVersion": "91",
