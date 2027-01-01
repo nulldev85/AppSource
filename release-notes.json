@@ -21,6 +21,38 @@
     {
       "bundleIdentifier": "com.nulldev85.NullSports.iOS",
       "version": "0.21.0",
+      "buildVersion": "1635",
+      "sourceSHAs": [
+        "c598a9da389e47dc971418ba851a82aec00399bb"
+      ],
+      "notes": [
+        "sports channels are ready when you open the app. no more waiting on it to match every game",
+        "guide loads faster, and only redownloads when something actually changed",
+        "posters, logos and crests load before you get to the tab. first launch still has to download them",
+        "artwork sticks around when you leave the app and come back",
+        "fixed a few crashes, and one on tvOS that was coming for anyone with a huge watch history",
+        "tvOS: older builds might not read a long watch history after this one, so rolling back isn't a great idea"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports",
+      "version": "0.21.0",
+      "buildVersion": "1353",
+      "sourceSHAs": [
+        "c598a9da389e47dc971418ba851a82aec00399bb"
+      ],
+      "notes": [
+        "sports channels are ready when you open the app. no more waiting on it to match every game",
+        "guide loads faster, and only redownloads when something actually changed",
+        "posters, logos and crests load before you get to the tab. first launch still has to download them",
+        "artwork sticks around when you leave the app and come back",
+        "fixed a few crashes, and one on tvOS that was coming for anyone with a huge watch history",
+        "tvOS: older builds might not read a long watch history after this one, so rolling back isn't a great idea"
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nulldev85.NullSports.iOS",
+      "version": "0.21.0",
       "buildVersion": "1618",
       "sourceSHAs": [
         "0667d9b778f6f2251a9948504acb2d7000d13442"
