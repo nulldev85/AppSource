@@ -197,6 +197,15 @@
       "versions": [
         {
           "version": "0.21.0",
+          "buildVersion": "1635",
+          "date": "2027-01-01T08:33:13Z",
+          "localizedDescription": "• sports channels are ready when you open the app. no more waiting on it to match every game\n• guide loads faster, and only redownloads when something actually changed\n• posters, logos and crests load before you get to the tab. first launch still has to download them\n• artwork sticks around when you leave the app and come back\n• fixed a few crashes, and one on tvOS that was coming for anyone with a huge watch history\n• tvOS: older builds might not read a long watch history after this one, so rolling back isn't a great idea",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-53110259881/Lineup-iPhone-0.21.0-1635.ipa",
+          "size": 46558862,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.21.0",
           "buildVersion": "1618",
           "date": "2026-12-31T00:44:25Z",
           "localizedDescription": "• live audio drifting out of sync (AetherEngine): it checks itself now and resyncs. if you still have to mash Live, tell me which channel\n• live channels start playing at ~2.5s of buffer instead of sitting on a frozen frame. little faster, still working on it\n• tvOS: themes, no more white focus frame, bigger text, and player controls that don't lag\n• tvOS: fixed the blank Continue Watching cards\n• iOS: slimmer player menu, and the player finally fits the screen it's on\n• iOS: Guide categories collapse with one provider, and stay collapsed\n• AetherEngine 7.87.0. also the snow is gone, it's basically January",
@@ -338,15 +347,6 @@
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-45581165737/Lineup-iPhone-0.20.1-1271.ipa",
           "size": 40278236,
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.20.0",
-          "buildVersion": "1269",
-          "date": "2026-11-24T10:53:21Z",
-          "localizedDescription": "• New: Network Activity, in Settings › Diagnostics. A live monitor of every request Lineup sends, as it happens: which server, how big, whether it worked, plus a little graph that wiggles along in real time.\n• Your IPTV providers and media servers get their own list, with how many times each one was asked in the last minute and the last hour. Usernames, passwords and API keys are left out, so screenshot away and show your provider the receipts.\n• The TV Guide should be filled in when you open the app, instead of half the sports channels showing one lonely show and a whole lot of nothing until you refreshed by hand.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-45372237085/Lineup-iPhone-0.20.0-1269.ipa",
-          "size": 40239545,
-          "minOSVersion": "18.0"
         }
       ]
     },
@@ -360,6 +360,15 @@
       "tintColor": "#168CFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "0.21.0",
+          "buildVersion": "1353",
+          "date": "2027-01-01T08:17:58Z",
+          "localizedDescription": "• sports channels are ready when you open the app. no more waiting on it to match every game\n• guide loads faster, and only redownloads when something actually changed\n• posters, logos and crests load before you get to the tab. first launch still has to download them\n• artwork sticks around when you leave the app and come back\n• fixed a few crashes, and one on tvOS that was coming for anyone with a huge watch history\n• tvOS: older builds might not read a long watch history after this one, so rolling back isn't a great idea",
+          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-53110259822-1/Lineup-tvOS-0.21.0-1353.ipa",
+          "size": 55718442,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.21.0",
           "buildVersion": "1337",
@@ -466,24 +475,6 @@
           "localizedDescription": "• Rebuilt the stream picker on iPhone and Apple TV with artwork-tinted backdrops, search, and server filters. No more squinting thru 40 identical release names\n• Streaming shelf cards actually feel alive now, smooth poster transitions with the movie/show logo floating above the service mark\n• Killed the loud color-filled server buttons in Library for a clean Liquid Glass menu, proper server fonts, and fanned poster folders. Also fixed Emby and Jellyfin on Apple TV getting stuck loading forever like they forgot why they walked in the room\n• Apple TV live player finally caught up to iPhone, the built-in Apple TV remote got a sleek matte hardware look, and iPhone's player menus quit lagging or accidentally closing the player mid-tap\n• Live TV playback stops randomly disconnecting/reconnecting now. Fixed false disconnect triggers on stream resets, gave Aether and MPV more breathing room before calling a stream stalled, fixed AIOStreams episode logos, and stopped ESPN from resetting live scores back to 0-0",
           "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47383960503-2/Lineup-tvOS-0.21.0-1118.ipa",
           "size": 53675975,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "1107",
-          "date": "2026-12-03T09:07:06Z",
-          "localizedDescription": "• Quick hotfix for the ESPN 403 errors some folks hit right after updating: turns out the app was acting like an over-caffeinated toddler and firing 100+ scoreboard requests a minute (including off-season leagues like MLB in December), which made ESPN put your IP in timeout.\n• Added proper per-league caching (45s only when games are actually live, 10m when idle, 30m for off-season leagues, 60m for tomorrow) plus automatic 403/429 backoff so Lineup plays nice and never trips ESPN's rate limiter again.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47065139005-2/Lineup-tvOS-0.21.0-1107.ipa",
-          "size": 53543364,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.21.0",
-          "buildVersion": "1103",
-          "date": "2026-12-03T04:52:20Z",
-          "localizedDescription": "• URGENT — update ASAP: ESPN got salty and blocked my server's IP, freezing live NBA, NHL, NFL, and MLB scores at 0-0 all night. Both iPhone and Apple TV now grab scores straight from ESPN on their own, so one cranky server can never nuke scores for everyone again.\n• iPhone Live TV player got a full Liquid Glass overhaul: channels launch straight into fullscreen with PiP, a floating Multiview mini-player, AirPlay, Brightness & Volume sliders, and a cross-playlist Quality switcher (4K/FHD/HD).\n• Also new in the iPhone player: audio delay & track picker, subtitle settings, aspect ratios (Original, Fill, Stretch, 4:3, 21:9), live engine switching, a sleep timer, and the 3-bar Lineup logo animating while channels load or buffer.\n• Info, Matches (filtered to the sports you actually follow), Favorites, Recent, and Replay now live in Lineup's native tab bar, Live Stats is back for sports games, and the Sports/Search pills (plus a yellow My Teams pill) finally match.",
-          "downloadURL": "https://github.com/nulldev85/AppSource/releases/download/dist-nullsports-source-tvos-47037023866-1/Lineup-tvOS-0.21.0-1103.ipa",
-          "size": 53534545,
           "minOSVersion": "18.0"
         }
       ]
