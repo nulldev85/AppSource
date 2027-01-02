@@ -4,6 +4,21 @@
     {
       "bundleIdentifier": "com.elmat.NullSign",
       "version": "2.0.0",
+      "buildVersion": "106",
+      "sourceSHAs": [
+        "07f952ab1492d10f4c93df98e703d7baadff893a"
+      ],
+      "notes": [
+        "Small one today. Go back to what you were doing.",
+        "Apple TV apps show their actual icons now. Blank squares were not the vibe.",
+        "The iPhone and Apple TV versions of an app stopped stealing each other's labels.",
+        "GitHub repos list the Apple TV version too, if there is one.",
+        "Little button on the Apps page flips back to your repo list. You no longer have to dig through Settings for it."
+      ]
+    },
+    {
+      "bundleIdentifier": "com.elmat.NullSign",
+      "version": "2.0.0",
       "buildVersion": "102",
       "sourceSHAs": [
         "665f1aa37bbfddbe84b2bd8dbe9b6a0db31e462e"
